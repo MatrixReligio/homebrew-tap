@@ -1,7 +1,9 @@
 # MatrixReligio Homebrew tap
 
 ```sh
-brew install --cask matrixreligio/tap/wilco-host
+brew tap matrixreligio/tap
+brew trust matrixreligio/tap   # Homebrew 7 and later
+brew install --cask wilco-host
 ```
 
 | Cask | What it is |
