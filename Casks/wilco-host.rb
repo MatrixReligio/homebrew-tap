@@ -1,6 +1,6 @@
 cask "wilco-host" do
-  version "1.0.1"
-  sha256 "375dd0fc90de169d9fe02e76a3323739d041b7c3f3b412a539b466f218fbe1d0"
+  version "1.0.2"
+  sha256 "f601368efce56b3020e555cc265b4a605e35db996d10c80f7e2b50ba8ebd5b3e"
 
   url "https://github.com/MatrixReligio/wilco-releases/releases/download/v#{version}/Wilco-Host-#{version}.dmg",
       verified: "github.com/MatrixReligio/wilco-releases/"
